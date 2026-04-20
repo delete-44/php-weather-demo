@@ -4,4 +4,8 @@ A demo app (built following this wonderful tutorial: https://laravel.com/learn/p
 
 Uses https://open-meteo.com/ for API requests.
 
-Usage: `php weather.php Vienna`
+Usage:
+
+`composer install`
+
+`php weather.php Vienna`
